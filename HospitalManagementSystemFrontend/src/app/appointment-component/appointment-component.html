@@ -1,0 +1,136 @@
+
+
+<nav class="navbar navbar-expand-lg hospital-navbar shadow-sm">
+  <div class="container-fluid">
+
+    <!-- Brand / Hospital Name -->
+    <a class="navbar-brand fs-2 fw-bold" href="#">
+      🏥 Sulochana Hospital
+    </a>
+
+    <!-- Toggler for mobile view -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#adminNavbar" aria-controls="adminNavbar"
+      aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar Content -->
+    <div class="collapse navbar-collapse" id="adminNavbar">
+      
+      <!-- Marquee -->
+      <marquee class="welcome-text mx-auto">
+        Welcome to Sulochana Hospital - Admin Dashboard
+      </marquee>
+
+      <!-- Links -->
+      <ul class="navbar-nav ms-auto">
+
+         <li class="nav-item">
+          <a routerLink="/home" class="nav-link fs-5">HomeC</a>
+        </li>
+
+        <li class="nav-item">
+          <a routerLink="/admin" class="nav-link fs-5">Admin</a>
+        </li>
+
+
+        <li class="nav-item">
+          <a routerLink="/reports" class="nav-link fs-5">Reports</a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/settings" class="nav-link fs-5">Settings</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<h3 class="text-center text-primary">Appointments</h3>
+
+<table class="table table-bordered table-hover table-light w-75 mx-auto text-center">
+  <thead class="table-info">
+    <tr>
+        <th>Id</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>symptoms</th>
+        <th>number</th>
+        <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let ap of aplist">
+        <td>{{ap.id}}</td>
+        <td>{{ap.name}}</td>
+        <td>{{ap.age}}</td>
+        <td>{{ap.symptoms}}</td>
+        <td>{{ap.number}}</td>
+        <td><button  class="btn btn-danger btn-sm" (click)="deleteAppointment(ap.id)">Delete</button>
+        <a  href="/update">Update </a></td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="w-50 mx-auto mt-4 p-3 border rounded bg-light shadow">
+  <h4 class="text-center text-primary">Add New Appointment</h4>
+  <form (ngSubmit)="onSubmit()">
+    <div class="mb-3">
+      <label class="form-label">Name</label>
+      <input  name="name" class="form-control" required [(ngModel)]="appointment.name">
+    </div>
+
+     <div class="mb-3">
+      <label class="form-label">Age</label>
+      <input  name="age" class="form-control" required [(ngModel)]="appointment.age">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Symptoms</label>
+      <input  name="symptoms" class="form-control" required [(ngModel)]="appointment.symptoms">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Number</label>
+      <input  name="number" class="form-control" required [(ngModel)]="appointment.number">
+    </div>
+
+
+    <button type="submit" class="btn btn-success w-100">Add Appointment</button>
+  </form>
+</div>
+
+<style>
+  .hospital-navbar {
+    background: linear-gradient(90deg, #4db6ac, #80deea); /* soft teal-blue */
+    padding: 1.5rem 2rem; /* bigger height */
+  }
+
+  .hospital-navbar .navbar-brand {
+    color: #ffffff !important;
+    font-size: 2rem;
+    letter-spacing: 1px;
+  }
+
+  .hospital-navbar .nav-link {
+    color: #fdfdfd !important;
+    margin: 0 10px;
+    transition: 0.3s;
+  }
+
+  .hospital-navbar .nav-link:hover {
+    color: #004d40 !important; /* dark teal hover */
+    font-weight: bold;
+  }
+
+  .welcome-text {
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+
+  table {
+    border-radius: 10px;
+    overflow: hidden;
+  }
+</style>

@@ -1,0 +1,356 @@
+<!-- home.component.html -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="assets/logo.png" alt="Sulochana Hospital Logo" class="logo me-2" />
+      <span class="fw-bold">Sulochana Hospital</span>
+    </a>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav align-items-center">
+        <li class="nav-item me-3">
+          <button class="btn btn-outline-light" routerLink="">
+            Login as Doctor
+          </button>
+        </li>
+        <li class="nav-item">
+          <button class="btn btn-outline-light" routerLink="/admin">
+            Login as Admin
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero-section text-center text-white d-flex flex-column align-items-center justify-content-center">
+  <div class="overlay"></div>
+  <img src="assets/sulochana.jpg" alt="Sulochana Hospital" class="hero-image" />
+  <h1 class="hero-title">Sulochana Hospital</h1>
+  <div class="hero-points d-flex gap-4 mt-3 flex-wrap justify-content-center">
+    <div class="point d-flex align-items-center gap-2 px-3 py-2 rounded shadow-sm bg-dark-transparent">
+      <i class="bi bi-person-badge-fill"></i>
+      <span>50+ Doctors</span>
+    </div>
+    <div class="point d-flex align-items-center gap-2 px-3 py-2 rounded shadow-sm bg-dark-transparent">
+      <i class="bi bi-heart-pulse-fill"></i>
+      <span>Advanced Treatment</span>
+    </div>
+    <div class="point d-flex align-items-center gap-2 px-3 py-2 rounded shadow-sm bg-dark-transparent">
+      <i class="bi bi-flask-fill"></i>
+      <span>Clinical Research</span>
+    </div>
+  </div>
+</header>
+
+<section class="container my-5 why-section p-4 rounded shadow-lg">
+  <h2 class="text-center mb-4 fw-bold text-primary">Why Choose Sulochana Hospital?</h2>
+  <p class="text-center lead mx-auto" style="max-width: 800px; color: #333; font-style: italic; line-height: 1.6;">
+    At <span class="text-primary fw-bold">Sulochana Hospital</span>, we combine compassionate care with cutting-edge technology to deliver exceptional healthcare services. Our dedicated team of medical professionals ensures personalized treatment plans tailored to each patient’s unique needs. We are committed to advancing medical research and providing a healing environment that fosters wellness and recovery.
+  </p>
+  <div class="text-center mt-4">
+    <button class="btn btn-primary btn-lg shadow">Learn More</button>
+  </div>
+</section>
+
+<!-- New Specialization Section -->
+<section class="specialization-section container my-5">
+  <h2 class="text-center mb-4 fw-bold text-primary">Our Specializations</h2>
+  <div class="row g-4">
+    <div class="col-md-4 text-center specialization-card p-4 shadow-sm rounded">
+      <img src="assets/general-medicine.png" alt="General Medicine" class="specialization-icon mb-3" />
+      <h5>General Medicine</h5>
+      <p>Comprehensive care for adults with a wide range of illnesses and conditions.</p>
+    </div>
+    <div class="col-md-4 text-center specialization-card p-4 shadow-sm rounded">
+      <img src="assets/ortho.png" alt="Orthopedics" class="specialization-icon mb-3" />
+      <h5>Orthopedics</h5>
+      <p>Expert treatment for bones, joints, ligaments, and muscles to restore mobility.</p>
+    </div>
+    <div class="col-md-4 text-center specialization-card p-4 shadow-sm rounded">
+      <img src="assets/dental.png" alt="Dental" class="specialization-icon mb-3" />
+      <h5>Dental Care</h5>
+      <p>Advanced dental treatments for healthy teeth and beautiful smiles.</p>
+    </div>
+    <div class="col-md-4 text-center specialization-card p-4 shadow-sm rounded">
+      <img src="assets/ophthalmology.png" alt="Ophthalmology" class="specialization-icon mb-3" />
+      <h5>Ophthalmology</h5>
+      <p>Comprehensive eye care including diagnosis and treatment of eye disorders.</p>
+    </div>
+    <div class="col-md-4 text-center specialization-card p-4 shadow-sm rounded">
+      <img src="assets/neurology.png" alt="Neurology" class="specialization-icon mb-3" />
+      <h5>Neurology</h5>
+      <p>Specialized care for disorders of the nervous system and brain health.</p>
+    </div>
+    <div class="col-md-4 text-center specialization-card p-4 shadow-sm rounded">
+      <img src="assets/other-departments.png" alt="Other Departments" class="specialization-icon mb-3" />
+      <h5>Other Departments</h5>
+      <p>Wide range of other specialized departments to meet all your healthcare needs.</p>
+    </div>
+  </div>
+</section>
+
+<section class="features-section container my-5">
+  <h2 class="text-center mb-4 fw-bold">Our Features</h2>
+  <div class="row g-4">
+    <div class="col-md-4 text-center feature-card p-4 shadow-sm rounded">
+      <img src="assets/ambulance.png" alt="Ambulance" class="feature-icon mb-3" />
+      <h5>24/7 Ambulance Service</h5>
+      <p>Quick and reliable ambulance service anytime you need.</p>
+    </div>
+    <div class="col-md-4 text-center feature-card p-4 shadow-sm rounded">
+      <img src="assets/24hours.png" alt="24 Hours" class="feature-icon mb-3" />
+      <h5>24 Hours Emergency</h5>
+      <p>Round the clock emergency care for all patients.</p>
+    </div>
+    <div class="col-md-4 text-center feature-card p-4 shadow-sm rounded">
+      <img src="assets/international-doctors.png" alt="International Doctors" class="feature-icon mb-3" />
+      <h5>International Doctors</h5>
+      <p>Experienced doctors from around the globe.</p>
+    </div>
+  </div>
+</section>
+
+<section class="trustee-section container my-5">
+  <h2 class="text-center mb-4 fw-bold text-primary">Our Trustees</h2>
+  <div class="row justify-content-center g-4">
+    <div class="col-md-4 text-center">
+      <div class="trustee-card p-4 shadow-sm rounded bg-light">
+        <img src="assets/sulochana-bharti.jpg" alt="Sulochana Bharti" class="trustee-photo mb-3 rounded" />
+        <h5 class="fw-bold">Sulochana Bharti</h5>
+        <p class="text-muted fst-italic">Founder of Hospital</p>
+      </div>
+    </div>
+    <div class="col-md-4 text-center">
+      <div class="trustee-card p-4 shadow-sm rounded bg-light">
+        <img src="assets/ashish-bharti.jpg" alt="Ashish Bharti" class="trustee-photo mb-3 rounded" />
+        <h5 class="fw-bold">Ashish Bharti</h5>
+        <p class="text-muted fst-italic">Manager</p>
+      </div>
+    </div>
+    <div class="col-md-4 text-center">
+      <div class="trustee-card p-4 shadow-sm rounded bg-light">
+        <img src="assets/ajay-bharti.jpg" alt="Ajay Bharti" class="trustee-photo mb-3 rounded" />
+        <h5 class="fw-bold">Ajay Bharti</h5>
+        <p class="text-muted fst-italic">CEO</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-primary text-white py-4">
+  <div class="container text-center">
+    <h5>Contact Us</h5>
+    <p>
+      Sulochana Hospital, Yavtmal, Darda Naka<br />
+      Phone: 7776826526 | Email: info@sulochana.com
+    </p>
+    <small>&copy; 2024 Sulochana Hospital. All rights reserved.</small>
+  </div>
+</footer>
+
+<!-- Styles -->
+<style>
+  /* Navbar brand */
+  .navbar-brand {
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+  }
+
+  .logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+  }
+
+  /* Hero Section */
+  .hero-section {
+    position: relative;
+    height: 60vh;
+    overflow: hidden;
+    padding: 0 1rem;
+  }
+
+  .hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.6);
+    z-index: 1;
+  }
+
+  .hero-title {
+    position: relative;
+    z-index: 2;
+    font-size: 4rem;
+    font-weight: 900;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+  }
+
+  .hero-points {
+    position: relative;
+    z-index: 2;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #68c32b;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+  }
+
+  .point {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.55);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: background 0.3s ease;
+  }
+
+  .point:hover {
+    background: rgba(0, 0, 0, 0.75);
+  }
+
+  .point i {
+    font-size: 1.5rem;
+    color: #ffd700; /* gold color for icons */
+  }
+
+  /* Why Section */
+  .why-section {
+    background: #f0f8ff;
+    border: 2px solid #0d6efd;
+  }
+
+  .why-section h2 {
+    text-shadow: 1px 1px 3px rgba(13, 110, 253, 0.5);
+  }
+
+  .why-section p {
+    font-size: 1.15rem;
+  }
+
+  .why-section button {
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+
+  /* Specialization Section */
+  .specialization-section h2 {
+    text-shadow: 1px 1px 3px rgba(13, 110, 253, 0.5);
+    margin-bottom: 2rem;
+  }
+
+  .specialization-card {
+    background: #ffffff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .specialization-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  }
+
+  .specialization-icon {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    margin-bottom: 1rem;
+  }
+
+  .specialization-card h5 {
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: #0d6efd;
+  }
+
+  .specialization-card p {
+    color: #555;
+    font-size: 1rem;
+  }
+
+  /* Features Section */
+  .feature-icon {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+  }
+
+  .feature-card h5 {
+    margin-top: 1rem;
+    font-weight: 700;
+  }
+
+  .feature-card p {
+    color: #555;
+  }
+
+  /* Trustee Section */
+  .trustee-card {
+    background: #ffffff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding-bottom: 1rem;
+  }
+
+  .trustee-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  }
+
+  .trustee-photo {
+    width: 100%;
+    height: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 12px 12px 0 0;
+  }
+
+  .trustee-card h5 {
+    margin-top: 1rem;
+  }
+
+  .trustee-card p {
+    font-style: italic;
+    color: #666;
+  }
+
+  /* Footer */
+  footer h5 {
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
+
+  footer p {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 576px) {
+    .hero-title {
+      font-size: 2.5rem;
+    }
+    .hero-points {
+      font-size: 1rem;
+    }
+    .trustee-photo {
+      max-height: 200px;
+    }
+  }
+</style>

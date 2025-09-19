@@ -1,0 +1,150 @@
+<!-- Admin Navbar -->
+<nav class="navbar navbar-expand-lg hospital-navbar shadow-sm">
+  <div class="container-fluid">
+
+    <!-- Brand / Hospital Name -->
+    <a class="navbar-brand fs-2 fw-bold" href="#">
+      🏥 Sulochana Hospital
+    </a>
+
+    <!-- Toggler for mobile view -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#adminNavbar" aria-controls="adminNavbar"
+      aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar Content -->
+    <div class="collapse navbar-collapse" id="adminNavbar">
+      
+      <!-- Marquee -->
+      <marquee class="welcome-text mx-auto">
+        Welcome to Sulochana Hospital - Admin Dashboard
+      </marquee>
+
+      <!-- Links -->
+      <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item">
+          <a routerLink="/home" class="nav-link fs-5">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a routerLink="/appointments" class="nav-link fs-5">Appointments</a>
+        </li>
+
+
+        <li class="nav-item">
+          <a routerLink="/reports" class="nav-link fs-5">Reports</a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/settings" class="nav-link fs-5">Settings</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+<!-- Table (Centered) -->
+<table class="table table-bordered table-hover table-light w-75 mx-auto text-center">
+  <thead class="table-info">
+    <tr>
+        <th>Id</th>
+        <th>Patient Name</th>
+        <th>Age</th>
+        <th>Blood</th>
+        <th>Fess</th>
+        <th>Urgency</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let patient of PatientList">
+        <td>{{patient.id}}</td>
+        <td>{{patient.patientname}}</td>
+        <td>{{patient.age}}</td>
+        <td>{{patient.blood}}</td>
+        <td>{{patient.fees}}</td>
+        <td>{{patient.urgency}}</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="w-50 mx-auto mt-4 p-3 border rounded bg-light shadow">
+  <h4 class="text-center text-primary">Add New Patient</h4>
+  <form (ngSubmit)="onSubmit()">
+    <div class="mb-3">
+      <label class="form-label">Name</label>
+      <input  name="name" class="form-control" required [(ngModel)]="p.patientname">
+    </div>
+
+     <div class="mb-3">
+      <label class="form-label">Age</label>
+      <input  name="age" class="form-control" required [(ngModel)]="p.age">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Blood</label>
+      <input  name="blood" class="form-control" required [(ngModel)]="p.blood">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">fees</label>
+      <input  name="fees" class="form-control" required [(ngModel)]="p.fees">
+    </div>
+
+     <div class="mb-3">
+      <label class="form-label">Urgency</label>
+      <input  name="urgency" class="form-control" required [(ngModel)]="p.urgency">
+    </div>
+
+     <div class="mb-3">
+      <label class="form-label">Dose</label>
+      <input  name="dose" class="form-control" required [(ngModel)]="p.dose">
+    </div>
+
+     <div class="mb-3">
+      <label class="form-label">Prescription</label>
+      <input  name="prescription" class="form-control" required [(ngModel)]="p.prescription">
+    </div>
+
+    <button type="submit" class="btn btn-success w-100">Add Appointment</button>
+  </form>
+</div>
+
+<!-- Custom CSS -->
+<style>
+  .hospital-navbar {
+    background: linear-gradient(90deg, #4db6ac, #80deea); /* soft teal-blue */
+    padding: 1.5rem 2rem; /* bigger height */
+  }
+
+  .hospital-navbar .navbar-brand {
+    color: #ffffff !important;
+    font-size: 2rem;
+    letter-spacing: 1px;
+  }
+
+  .hospital-navbar .nav-link {
+    color: #fdfdfd !important;
+    margin: 0 10px;
+    transition: 0.3s;
+  }
+
+  .hospital-navbar .nav-link:hover {
+    color: #004d40 !important; /* dark teal hover */
+    font-weight: bold;
+  }
+
+  .welcome-text {
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+
+  table {
+    border-radius: 10px;
+    overflow: hidden;
+  }
+</style>
